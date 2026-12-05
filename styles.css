@@ -130,7 +130,7 @@ a:hover {
   gap: 1.75rem;
 }
 
-.header-nav a {
+.header-nav a:not(.btn) {
   text-decoration: none;
   color: var(--v-ink);
   font-size: 0.78rem;
@@ -139,8 +139,8 @@ a:hover {
   text-transform: uppercase;
 }
 
-.header-nav a:hover,
-.header-nav a[aria-current="page"] {
+.header-nav a:not(.btn):hover,
+.header-nav a:not(.btn)[aria-current="page"] {
   color: var(--v-ruby);
 }
 
@@ -162,14 +162,17 @@ a:hover {
   transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.btn-primary {
+.btn-primary,
+.header-nav a.btn-primary,
+.header-nav a.btn-primary[aria-current="page"] {
   background: var(--v-ruby);
   color: var(--v-white);
   border-color: var(--v-ruby);
   box-shadow: 0 6px 18px rgba(98, 13, 20, 0.2);
 }
 
-.btn-primary:hover {
+.btn-primary:hover,
+.header-nav a.btn-primary:hover {
   background: var(--v-ruby-hover);
   color: var(--v-white);
   transform: translateY(-1px);
