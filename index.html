@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VALENZA — Shopify Theme Merchant Documentation (v1.0.0)</title>
+  <meta name="description" content="Official merchant user guide for VALENZA v1.0.0 — Online Store 2.0 Shopify theme for Haute Joaillerie, Fine Diamonds, and Luxury Accessories.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#MainDocs">Skip to documentation content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-lockup" aria-label="VALENZA Documentation Home">
+        <span class="brand-wordmark">VALENZA</span>
+        <span class="brand-tag">Docs · v1.0.0</span>
+      </a>
+
+      <button type="button" class="mobile-menu-btn" data-menu-toggle aria-expanded="false" aria-controls="PrimaryDocsNav" aria-label="Toggle navigation menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav id="PrimaryDocsNav" class="header-nav" data-header-nav aria-label="Documentation Navigation">
+        <a href="index.html" aria-current="page">Documentation</a>
+        <a href="#templates">Templates</a>
+        <a href="#faqs">Setup FAQs</a>
+        <a href="support.html" class="btn btn-primary">Contact Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="docs-hero" aria-labelledby="DocsHeroTitle">
+    <div class="docs-hero-inner">
+      <div>
+        <span class="hero-kicker">Merchant Atelier Guide</span>
+        <h1 id="DocsHeroTitle" class="hero-title">VALENZA Theme Documentation</h1>
+        <p class="hero-subtitle">
+          Complete setup and customization reference for <strong>VALENZA (v1.0.0)</strong> — an Online Store 2.0 Shopify theme tailored for Haute Joaillerie, bespoke solitaires, natural diamonds, and luxury accessories.
+        </p>
+      </div>
+
+      <aside class="hero-meta-card" aria-label="Theme Release Metadata">
+        <ul class="hero-meta-list">
+          <li><span class="hero-meta-label">Architecture</span><strong>Online Store 2.0</strong></li>
+          <li><span class="hero-meta-label">Preset Included</span><strong>Valenza</strong></li>
+          <li><span class="hero-meta-label">Author</span><strong>Valenza Studio</strong></li>
+          <li><span class="hero-meta-label">Support</span><a href="support.html">Open Support Portal</a></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <div class="docs-shell">
+    <aside class="docs-sidebar" aria-label="Documentation Table of Contents">
+      <div class="search-box-wrap">
+        <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <label for="DocsSearchInput" class="skip-link">Search documentation</label>
+        <input id="DocsSearchInput" type="search" class="search-input" placeholder="Filter topics (e.g. hero, ring, @app)...">
+      </div>
+
+      <p class="sidebar-label">Chapters</p>
+      <ul class="toc-list">
+        <li><a class="toc-link is-active" href="#getting-started">1. Getting Started &amp; Admin Setup</a></li>
+        <li><a class="toc-link" href="#theme-settings">2. Colors, Fonts &amp; Global Settings</a></li>
+        <li><a class="toc-link" href="#header-footer">3. Header, Mega Menu &amp; Footer</a></li>
+        <li><a class="toc-link" href="#sections">4. Storefront &amp; Editorial Sections</a></li>
+        <li><a class="toc-link" href="#product-tools">5. Product &amp; Featured Product Tools</a></li>
+        <li><a class="toc-link" href="#collection-cart">6. Filters, Search &amp; Cart Drawer</a></li>
+        <li><a class="toc-link" href="#templates">7. Included Page &amp; Guide Templates</a></li>
+        <li><a class="toc-link" href="#apps-localization">8. App Blocks &amp; Multi-Currency</a></li>
+        <li><a class="toc-link" href="#faqs">9. Quick Setup Tips &amp; FAQs</a></li>
+      </ul>
+    </aside>
+
+    <main id="MainDocs" class="docs-content">
+      <div id="DocsSearchEmpty" class="empty-search-state" hidden>
+        <p><strong>No matching documentation chapter found.</strong></p>
+        <p>Try searching for keywords like <em>Hero</em>, <em>Swatches</em>, <em>Engraving</em>, <em>Filters</em>, or <em>Cart</em>.</p>
+        <button id="DocsSearchReset" type="button" class="btn btn-outline">Show All Chapters</button>
+      </div>
+
+      <!-- 1. Getting Started -->
+      <section id="getting-started" class="doc-section">
+        <span class="section-kicker">Chapter 01</span>
+        <h2>Getting Started &amp; Pre-Launch Store Setup</h2>
+
+        <h3>Installing VALENZA</h3>
+        <ol>
+          <li>In your Shopify Admin, navigate to <strong>Online Store &rarr; Themes</strong>.</li>
+          <li>Click <strong>Add theme &rarr; Upload zip file</strong> (or select VALENZA in your Theme Library).</li>
+          <li>Click <strong>Customize</strong> to open the Shopify Theme Editor.</li>
+          <li>VALENZA includes the flagship <strong>Valenza</strong> preset (<code>config/settings_data.json</code>), configured with four luxury color schemes (<code>scheme-1</code> through <code>scheme-4</code>).</li>
+        </ol>
+
+        <h3>Recommended Pre-Launch Store Checklist</h3>
+        <ul>
+          <li><strong>Menus (<code>Content &rarr; Menus</code>):</strong> Assign your primary menu inside the <strong>Header</strong> section, set your customer account menu handle (default: <code>customer-account-main-menu</code>), and assign up to four link columns in the <strong>Footer</strong>.</li>
+          <li><strong>Filters &amp; Swatches (<code>Apps &rarr; Search &amp; Discovery &rarr; Filters</code>):</strong> Enable filters for <strong>Availability</strong>, <strong>Price</strong>, and options/metafields such as <strong>Metal</strong>, <strong>Color</strong>, <strong>Diamond Shape</strong>, or <strong>Carat</strong>. Option filters named <em>Color</em>, <em>Metal</em>, <em>Finish</em>, or <em>Material</em> automatically display interactive visual swatches.</li>
+          <li><strong>Store Policies (<code>Settings &rarr; Policies</code>):</strong> Save your <strong>Terms of service</strong>, <strong>Refund policy</strong>, <strong>Privacy policy</strong>, and <strong>Shipping policy</strong> so footer and checkout links populate automatically.</li>
+          <li><strong>Pages &amp; Editorial Blog:</strong> Assign specialized page templates under <strong>Online Store &rarr; Pages &rarr; Theme template</strong>, and publish essays under the <code>journal</code> blog handle with high-resolution featured images.</li>
+        </ul>
+      </section>
+
+      <!-- 2. Global Theme Settings -->
+      <section id="theme-settings" class="doc-section">
+        <span class="section-kicker">Chapter 02</span>
+        <h2>Colors, Typography &amp; Global Theme Settings</h2>
+        <p>Open <strong>Theme settings</strong> (gear icon in the Theme Editor) to configure your brand identity globally across every page template.</p>
+
+        <h3>Four Signature Color Schemes</h3>
+        <div class="schemes-grid">
+          <div class="scheme-card">
+            <div class="scheme-swatch-row">
+              <span class="swatch-chip" style="background:#FFFFFF;" title="White"></span>
+              <span class="swatch-chip" style="background:#141414;" title="Onyx"></span>
+            </div>
+            <h4>Scheme 1 &mdash; Pure White</h4>
+            <p>Base <code>#FFFFFF</code> canvas with <code>#141414</code> high-contrast onyx typography.</p>
+          </div>
+          <div class="scheme-card">
+            <div class="scheme-swatch-row">
+              <span class="swatch-chip" style="background:#FAF8F5;" title="Warm Ivory"></span>
+              <span class="swatch-chip" style="background:#620D14;" title="Ruby Wine"></span>
+            </div>
+            <h4>Scheme 2 &mdash; Warm Ivory</h4>
+            <p>Soft <code>#FAF8F5</code> ivory framing paired with <code>#620D14</code> ruby accents.</p>
+          </div>
+          <div class="scheme-card">
+            <div class="scheme-swatch-row">
+              <span class="swatch-chip" style="background:#141414;" title="Obsidian"></span>
+              <span class="swatch-chip" style="background:#EDE5DC;" title="Warm Sand"></span>
+            </div>
+            <h4>Scheme 3 &mdash; Obsidian</h4>
+            <p>Deep <code>#141414</code> charcoal surface with warm <code>#FAF8F5</code> and <code>#EDE5DC</code> highlights.</p>
+          </div>
+          <div class="scheme-card">
+            <div class="scheme-swatch-row">
+              <span class="swatch-chip" style="background:#EDE5DC;" title="Warm Sand"></span>
+              <span class="swatch-chip" style="background:#620D14;" title="Ruby Wine"></span>
+            </div>
+            <h4>Scheme 4 &mdash; Warm Sand</h4>
+            <p>Distinctive <code>#EDE5DC</code> atelier sand tone paired with ruby editorial ink.</p>
+          </div>
+        </div>
+
+        <ul>
+          <li><strong>Three-Tier Typography Pickers:</strong> Uses native Shopify CDN <code>font_picker</code> settings for <strong>Heading Font</strong> (default: <em>Playfair Display</em>), <strong>Body Font</strong> (default: <em>Montserrat</em>), and <strong>Calligraphy Script Font</strong> (default: <em>Pinyon Script</em>).</li>
+          <li><strong>Favicon:</strong> Upload a <code>32 &times; 32px</code> or <code>64 &times; 64px</code> PNG icon under <strong>Theme settings &rarr; Favicon</strong> (falls back to a luxury monogram SVG if blank).</li>
+          <li><strong>Product Grid &amp; Cards:</strong> Toggle <em>Show jewelry brand/vendor</em> and <em>Show secondary lifestyle image on hover</em>.</li>
+          <li><strong>Shopping Bag &amp; Checkout:</strong> Switch seamlessly between <strong>Slide-out Drawer</strong> (recommended) and <strong>Full Cart Page</strong>, plus enter social URLs for Instagram, Pinterest, X / Twitter, and TikTok.</li>
+        </ul>
+      </section>
+
+      <!-- 3. Header & Footer -->
+      <section id="header-footer" class="doc-section">
+        <span class="section-kicker">Chapter 03</span>
+        <h2>Header, Mega Menu, Account &amp; Footer</h2>
+
+        <h3>Announcement Bar (<code>sections/announcement-bar.liquid</code>)</h3>
+        <ul>
+          <li>Supports both interactive <strong>Slider</strong> mode and smooth hardware-accelerated <strong>Marquee</strong> mode.</li>
+          <li>Includes dynamic <strong>Free Insured Shipping Goal</strong> progress messaging, countdown blocks, sticky options, and color schemes.</li>
+        </ul>
+
+        <h3>Header &amp; Mega Menu (<code>sections/header.liquid</code>)</h3>
+        <ul>
+          <li><strong>Transparent-to-Sticky Header:</strong> Transparent overlay option on the homepage Hero Banner with smooth sticky reveal when scrolling up.</li>
+          <li><strong>In-Menu Promos &amp; Mega Menus:</strong> Add <code>Mega Menu Promotion</code> (<code>mega_menu</code>) blocks matching top-level link titles to display multi-column navigation plus up to two promotional image cards.</li>
+          <li><strong>New Customer Accounts (<code>&lt;shopify-account&gt;</code>):</strong> Built-in <code>&lt;shopify-account&gt;</code> web component visible on both desktop and mobile utilities, supporting Sign in with Shop and passwordless sign-in.</li>
+          <li><strong>Live Predictive Search (<code>sections/predictive-search.liquid</code>):</strong> Accessible search drawer returning instant suggestions across Products, Collections, Articles, and Pages.</li>
+          <li><strong>Mobile Navigation Drawer:</strong> Slide-out drawer with collapsible nested accordions and <code>&gt;= 44px</code> touch targets.</li>
+        </ul>
+
+        <h3>Footer (<code>sections/footer.liquid</code>)</h3>
+        <ul>
+          <li>Includes a full-width <strong>Newsletter Banner</strong>, up to 4 navigation columns, 3 curated gallery thumbnails, <strong>Follow on Shop</strong> option, payment icons, automatic <code>shop.policies</code> links, and native Country/Currency + Language <code>localization</code> selectors.</li>
+        </ul>
+      </section>
+
+      <!-- 4. Sections -->
+      <section id="sections" class="doc-section">
+        <span class="section-kicker">Chapter 04</span>
+        <h2>Storefront &amp; Editorial Sections</h2>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Section</th>
+                <th>File</th>
+                <th>Key Capabilities</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Luxury Hero Banner</strong></td>
+                <td><code>hero-banner.liquid</code></td>
+                <td>Separate Desktop &amp; Mobile images with Focal Point pickers (Center/Top/Bottom/Left/Right); Full width or Contained (24px radius); <strong>Show text &amp; buttons overlay</strong> (disabled by default for clean hero photography), <strong>Hide text overlay on mobile</strong>, optional <strong>Full banner click link</strong>; independent Desktop X/Y &amp; <strong>Mobile 9-corner placement</strong> (Top/Middle/Bottom &times; Left/Center/Right), mobile width %, and mobile height including <em>Adapt to mobile image ratio</em>.</td>
+              </tr>
+              <tr>
+                <td><strong>Featured Product</strong></td>
+                <td><code>featured-product.liquid</code></td>
+                <td>Feature any single product on the homepage or landing pages with <code>@app</code> blocks, gallery layouts (Carousel / 1-col / 2-col), left or right desktop media position, variant swatches, size guide modal, engraving, pickup availability, and onboarding placeholder state.</td>
+              </tr>
+              <tr>
+                <td><strong>Featured Collection</strong></td>
+                <td><code>featured-collection.liquid</code></td>
+                <td>Showcase a chosen collection with calligraphy eyebrow, configurable product limit (2&ndash;12), and optional <em>View All</em> CTA.</td>
+              </tr>
+              <tr>
+                <td><strong>Minimal Hover Grid</strong></td>
+                <td><code>minimal-product-grid.liquid</code></td>
+                <td>Clean editorial product grid with metallic swatch dots, subtle desktop hover Quick Add (<code>+</code>) directly into the Cart Drawer, and multi-currency fallback pricing.</td>
+              </tr>
+              <tr>
+                <td><strong>Curated Styles Gallery</strong></td>
+                <td><code>curated-styles.liquid</code></td>
+                <td>Supports <strong>Automatic Collection Mode</strong> (populates live products from 1 collection up to Max Products) and <strong>Manual Curated Blocks</strong>, secondary hover image rollover, price toggle, and touch scroll.</td>
+              </tr>
+              <tr>
+                <td><strong>Browse by Diamond Shape</strong></td>
+                <td><code>browse-by-shape.liquid</code></td>
+                <td>Interactive 10-cut silhouette bar (<em>Round, Oval, Emerald, Princess, Radiant, Cushion, Pear, Marquise, Elongated Cushion, Heart</em>) linking to curated diamond cuts.</td>
+              </tr>
+              <tr>
+                <td><strong>Dual Promo Banners</strong></td>
+                <td><code>dual-banner.liquid</code></td>
+                <td>Asymmetric or balanced 2-column promotional split cards with independent overlay tint, content corner placement, and pill/underline CTAs.</td>
+              </tr>
+              <tr>
+                <td><strong>Sticky Collections</strong></td>
+                <td><code>sticky-collection-showcase.liquid</code></td>
+                <td>Editorial lookbook combining sticky story copy and large featured imagery with an interactive horizontal collection carousel.</td>
+              </tr>
+              <tr>
+                <td><strong>Image with Text &amp; Banner</strong></td>
+                <td><code>image-with-text.liquid</code></td>
+                <td>Supports <strong>Cinematic Overlay (16:9)</strong> and <strong>Split Side-by-Side</strong> modes, optional dedicated Mobile Image (<code>image_mobile</code>), overlay scrim slider, and dual buttons.</td>
+              </tr>
+              <tr>
+                <td><strong>Collection List</strong></td>
+                <td><code>collection-list.liquid</code></td>
+                <td>Rounded category navigation thumbnails with customizable aspect ratios and border radius.</td>
+              </tr>
+              <tr>
+                <td><strong>Scrolling Press &amp; Logos</strong></td>
+                <td><code>scrolling-logos.liquid</code></td>
+                <td>Hardware-accelerated marquee strip (pauses off-screen via <code>IntersectionObserver</code>) for press features and certifications.</td>
+              </tr>
+              <tr>
+                <td><strong>Social Showcase</strong></td>
+                <td><code>social-showcase.liquid</code></td>
+                <td>Editorial lookbook / social mosaic strip supporting up to 8 linked image tiles.</td>
+              </tr>
+              <tr>
+                <td><strong>Luxury Trust Badges</strong></td>
+                <td><code>trust-badges.liquid</code></td>
+                <td>Four-pillar trust strip covering GIA/IGI certification, hallmarking, lifetime warranty, and insured shipping.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout">
+          <strong>Image Size Guidance Inside Editor:</strong> Every <code>image_picker</code> setting displays an inline recommendation tag showing ideal pixel dimensions and aspect ratios (such as <code>2880 &times; 1600px (16:9)</code> desktop, <code>1080 &times; 1440px (3:4)</code> mobile, or <code>1200 &times; 1500px (4:5)</code> portrait).
+        </div>
+      </section>
+
+      <!-- 5. Product & Jewelry Tools -->
+      <section id="product-tools" class="doc-section">
+        <span class="section-kicker">Chapter 05</span>
+        <h2>Product Page, Featured Product &amp; Jewelry Conversion Tools</h2>
+        <p>Both <strong>Product Details (<code>main-product.liquid</code>)</strong> and <strong>Featured Product (<code>featured-product.liquid</code>)</strong> run on a unified <code>snippets/product-section-body.liquid</code> architecture:</p>
+
+        <ul>
+          <li><strong>Multi-Media Gallery &amp; Zoom:</strong> Supports Grid 2-column, Grid 1-column, and Carousel modes, desktop/mobile thumbnails, Shopify MP4 video, YouTube/Vimeo external video, interactive 3D models, and fullscreen Lightbox zoom.</li>
+          <li><strong>Dynamic Pricing &amp; Shop Pay Installments:</strong> Displays variant pricing, compare-at badges, unit price measurement, tax copy, and <code>form | payment_terms</code>.</li>
+          <li><strong>Metallic &amp; Native Color Swatches:</strong> Renders 18K Yellow Gold, Rose Gold, White Gold, Platinum, Onyx, Emerald, Sapphire, and Ruby gradients automatically or reads native Shopify category swatch metafields (<em>Round, Square, Pill with Dot, Text Pill, Dropdown</em>).</li>
+          <li><strong>International Ring Size Guide:</strong> Interactive modal (<code>snippets/ring-size-modal.liquid</code>) converting <strong>US/CA, UK/AU, EU/ISO, India, Inner Diameter (mm), and Circumference (mm)</strong>, with a <strong>Wide Band (&gt;4 mm) +0.5 US size</strong> toggle and SVG measuring diagrams.</li>
+          <li><strong>Complimentary Laser Engraving:</strong> Expandable input with live character counter saving directly to cart as <code>properties[Laser Engraving]</code>.</li>
+          <li><strong>Buy Buttons, Selling Plans &amp; Gift Cards:</strong> AJAX Add to Bag, quantity steppers, Selling Plan selector, Gift Card Recipient delivery fields, accelerated checkout buttons (<code>payment_button</code>), and local boutique <strong>Pickup Availability</strong> drawer.</li>
+          <li><strong>Pair It With &amp; Sticky Add to Bag Bar:</strong> Cross-sell companion card (<code>custom.pair_with</code> metafield, manual pick, or collection fallback), collapsible accordions, Sticky ATC bar synced with active variants, and async <strong>Product Recommendations</strong> grid.</li>
+        </ul>
+      </section>
+
+      <!-- 6. Collections, Search & Cart Drawer -->
+      <section id="collection-cart" class="doc-section">
+        <span class="section-kicker">Chapter 06</span>
+        <h2>Collection Filtering, Search &amp; Cart Drawer</h2>
+
+        <h3>Collection Filtering &amp; Sorting (<code>main-collection-product-grid.liquid</code>)</h3>
+        <ul>
+          <li>Supports <strong>Drawer</strong> and <strong>Left Sidebar</strong> desktop layouts driven by Shopify <code>collection.filters</code> (Availability, Dynamic Price Range, List choices, and visual Swatch filters), sort selector, active filter removal chips, pagination, and curated empty states.</li>
+        </ul>
+
+        <h3>Predictive &amp; Full Search (<code>predictive-search.liquid</code>, <code>main-search.liquid</code>)</h3>
+        <ul>
+          <li>Instant search dropdown in the header plus a full filtered search results page with trending query chips and curated fallback collections (<code>search-curated-collections.liquid</code>).</li>
+        </ul>
+
+        <h3>Conversion Cart Drawer (<code>cart-drawer.liquid</code>) &amp; Cart Page (<code>main-cart.liquid</code>)</h3>
+        <ul>
+          <li><strong>Live Free Insured Shipping Bar:</strong> Tracks remaining spend dynamically against your configured <code>free_shipping_threshold</code> (store currency).</li>
+          <li><strong>Luxury Gift Packaging Toggle:</strong> Persists <code>attributes[Luxury Gift Packaging]</code> directly to the order.</li>
+          <li><strong>Order Note, Steppers &amp; Cross-Sells:</strong> Expandable order note textarea, quantity steppers, discount badges, line-item properties display, cross-sell recommendations, dynamic checkout buttons, and <code>@app</code> block support.</li>
+        </ul>
+      </section>
+
+      <!-- 7. Templates -->
+      <section id="templates" class="doc-section">
+        <span class="section-kicker">Chapter 07</span>
+        <h2>Included Brand, Education, Concierge &amp; System Templates</h2>
+        <p>Assign any custom page template under <strong>Online Store &rarr; Pages &rarr; Theme template</strong>. All internal template CTAs route gracefully via <code>snippets/safe-url.liquid</code> to avoid 404 dead links.</p>
+
+        <div class="templates-grid">
+          <div class="template-group">
+            <h4>Atelier &amp; Brand</h4>
+            <ul>
+              <li><code>page.about.json</code> &mdash; Maison Story &amp; Timeline</li>
+              <li><code>page.about-atelier.json</code> &mdash; Ring Anatomy Hotspots &amp; Artisans</li>
+              <li><code>page.about-modern.json</code> &mdash; Gallery Bento &amp; Metal Compare</li>
+              <li><code>page.sustainability.json</code> &mdash; Traceability &amp; Recycled Metals</li>
+              <li><code>page.certifications.json</code> &mdash; GIA/IGI Lab Dossier</li>
+              <li><code>page.accessibility.json</code> &mdash; WCAG AA Readability Tools</li>
+            </ul>
+          </div>
+
+          <div class="template-group">
+            <h4>Client Concierge</h4>
+            <ul>
+              <li><code>page.contact.json</code> &mdash; Concierge Desk &amp; Appointments</li>
+              <li><code>page.contact-bespoke.json</code> &mdash; Guided Bespoke Commission Brief</li>
+              <li><code>page.contact-boutiques.json</code> &mdash; Interactive Salon Finder</li>
+              <li><code>page.faqs.json</code> &mdash; Searchable FAQ Directory</li>
+              <li><code>page.shipping-returns.json</code> &mdash; Insured Transit &amp; Region Estimator</li>
+              <li><code>page.warranty-upgrade.json</code> &mdash; Coverage &amp; Upgrade Estimator</li>
+            </ul>
+          </div>
+
+          <div class="template-group">
+            <h4>Gemology &amp; Sizing Guides</h4>
+            <ul>
+              <li><code>page.diamond-4cs.json</code> &mdash; Interactive 4Cs Simulator Lab</li>
+              <li><code>page.diamond-shapes.json</code> &mdash; 10-Shape Ratio Cheat-Sheet</li>
+              <li><code>page.lab-vs-natural.json</code> &mdash; Carat Budget &amp; Science Matrix</li>
+              <li><code>page.moissanite-vs-diamond.json</code> &mdash; Optical &amp; Mohs Visualizer</li>
+              <li><code>page.engagement-ring-guide.json</code> &mdash; Setting &amp; Prong Switcher</li>
+              <li><code>page.wedding-band-guide.json</code> &mdash; Flush Stack Matcher</li>
+              <li><code>page.metals-guide.json</code> &mdash; Alloy Finder &amp; Karat Scale</li>
+              <li><code>page.ring-size-guide.json</code> &mdash; Digital Sizer &amp; Bracelet Chart</li>
+              <li><code>page.jewelry-care.json</code> &mdash; Home Spa &amp; Material Checker</li>
+            </ul>
+          </div>
+
+          <div class="template-group">
+            <h4>System Templates</h4>
+            <ul>
+              <li><code>index.json</code>, <code>collection.json</code>, <code>list-collections.json</code></li>
+              <li><code>product.json</code>, <code>cart.json</code>, <code>search.json</code>, <code>page.json</code></li>
+              <li><code>blog.json</code> &amp; <code>article.json</code> (with reading progress &amp; comments)</li>
+              <li><code>404.json</code> &amp; <code>password.json</code> (Obsidian/Ivory Private Vault)</li>
+              <li><code>gift_card.liquid</code> (QR code, Apple Wallet pass &amp; print layout)</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. App Blocks & Localization -->
+      <section id="apps-localization" class="doc-section">
+        <span class="section-kicker">Chapter 08</span>
+        <h2>App Blocks (<code>@app</code>), Localization &amp; Multi-Currency</h2>
+        <ul>
+          <li><strong>Supported <code>@app</code> &amp; <code>custom_liquid</code> Sections:</strong> <code>main-product.liquid</code>, <code>featured-product.liquid</code>, <code>main-cart.liquid</code>, <code>cart-drawer.liquid</code>, <code>main-page.liquid</code>, <code>main-blog.liquid</code>, <code>main-article.liquid</code>, <code>main-search.liquid</code>, <code>main-contact.liquid</code>, <code>contact-bespoke-commission-form.liquid</code>, <code>contact-salons-concierge-form.liquid</code>, and <code>main-password.liquid</code>.</li>
+          <li><strong>Multi-Currency Formatting:</strong> All product, search, cart drawer, and gift card totals dynamically obey Shopify <code>| money</code> filters and <code>shop.money_format</code>.</li>
+          <li><strong>Shopify Markets &amp; Languages:</strong> All interface labels route through <code>locales/en.default.json</code>, and Footer Country/Currency &amp; Language pickers appear automatically when multiple markets or languages are configured.</li>
+        </ul>
+      </section>
+
+      <!-- 9. FAQs -->
+      <section id="faqs" class="doc-section">
+        <span class="section-kicker">Chapter 09</span>
+        <h2>Quick Setup Tips &amp; FAQs</h2>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>How do I show or reposition overlay text on the Luxury Hero Banner?</summary>
+            <p>Open <strong>Customize &rarr; Luxury Hero Banner</strong>. By default, <strong>Show text &amp; buttons overlay</strong> is turned off to showcase clean photography. Turn it on anytime, then independently set <strong>Desktop X/Y</strong> and <strong>Mobile content placement</strong> (9 corner/edge positions from <em>Top left</em> to <em>Bottom right</em>), mobile text alignment, mobile content width %, and image focal points.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Why aren&rsquo;t color or metal swatches appearing on Collection Filters?</summary>
+            <p>Open <strong>Apps &rarr; Search &amp; Discovery &rarr; Filters</strong> in Shopify Admin and ensure a <strong>Metal</strong>, <strong>Color</strong>, or native category color/metal metafield filter is added and active. Product options on product pages automatically map standard 18K Gold / Platinum names or native Shopify swatch metafields.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How do I configure the Free Insured Shipping progress bar threshold?</summary>
+            <p>Open <strong>Customize &rarr; Cart Drawer</strong> and enter your store&rsquo;s base currency amount under <strong>Free shipping threshold (Store currency)</strong> (e.g., <code>350</code>).</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Can I highlight a signature solitaire directly on my homepage?</summary>
+            <p>Yes. Click <strong>Add section &rarr; Featured Product</strong> in the Theme Editor, pick any product, choose left or right gallery alignment, and reorder product blocks including <code>@app</code> extensions, variant swatches, ring size guide, and laser engraving.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; Valenza Studio &mdash; VALENZA Shopify Theme Documentation (v1.0.0)</span>
+      <span>Direct Support: <a href="mailto:mitulzalavadiya10@gmail.com">mitulzalavadiya10@gmail.com</a> &middot; <a href="support.html">Support Form</a></span>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
