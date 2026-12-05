@@ -163,10 +163,14 @@ a:hover {
 }
 
 .btn-primary,
+.btn-primary:visited,
+a.btn-primary,
+a.btn-primary:visited,
 .header-nav a.btn-primary,
+.header-nav a.btn-primary:visited,
 .header-nav a.btn-primary[aria-current="page"] {
   background: var(--v-ruby);
-  color: var(--v-white);
+  color: #FFFFFF !important;
   border-color: var(--v-ruby);
   box-shadow: 0 6px 18px rgba(98, 13, 20, 0.2);
 }
@@ -174,7 +178,7 @@ a:hover {
 .btn-primary:hover,
 .header-nav a.btn-primary:hover {
   background: var(--v-ruby-hover);
-  color: var(--v-white);
+  color: #FFFFFF !important;
   transform: translateY(-1px);
 }
 
